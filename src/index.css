@@ -1,0 +1,23 @@
+:root {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f4f4f4;
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+.senior-friendly {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.large-text {
+  font-size: 20px;
+}
